@@ -96,12 +96,6 @@ strong {
   }
 }
 
-.prompt {
-  margin: 0 0 12px;
-  font: 13px $mono;
-  color: rgba($accent, 0.7);
-}
-
 .name {
   margin: 0;
   font-size: clamp(2.25rem, 5vw, 3rem);
@@ -381,5 +375,34 @@ strong {
 
   .caret {
     animation: none;
+  }
+}
+
+.link {
+  color: $heading;
+  font-weight: 500;
+  border-bottom: 1px solid rgba($accent, 0.5);
+  transition: color 0.15s, border-color 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    color: $accent;
+    border-color: $accent;
+  }
+}
+
+.company {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: $accent;
+
+  svg {
+    transition: transform 0.15s;
+  }
+
+  &:hover svg,
+  &:focus-visible svg {
+    transform: translate(2px, -2px);
   }
 }

@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Quandiq Kalbaev',
   roles: ['AI Developer', 'Front-end Developer'],
-  tagline: 'I build AI agents and Claude-based automation for website development.',
+  tagline: 'I build AI agents that take the routine out of web development.',
   location: 'Tashkent, Uzbekistan',
   email: 'quandiqkalbaev@gmail.com',
 };
@@ -17,6 +17,7 @@ export type Job = {
   period: string;
   title: string;
   company: string;
+  url?: string;
   location: string;
   points: string[];
   tech: string[];
@@ -26,7 +27,8 @@ export const experience: Job[] = [
   {
     period: 'Jun 2025 — Present',
     title: 'Web Developer',
-    company: 'Lincoln Labs',
+    company: 'Civille',
+    url: 'https://getciville.com',
     location: 'Remote',
     points: [
       'Built AI agent skills (Claude Code, MCP) that automate the website build pipeline.',
@@ -42,6 +44,7 @@ export const experience: Job[] = [
     period: 'Oct 2023 — Feb 2025',
     title: 'Web Developer',
     company: 'AX Technologies',
+    url: 'https://uz.linkedin.com/company/ax-technology-uz',
     location: 'Tashkent',
     points: [
       'Delivered pixel-perfect, responsive layouts using HTML, SCSS and JavaScript with Webpack/Gulp.',
