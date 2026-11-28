@@ -10,7 +10,6 @@ export default function Sidebar({ sections, active }: { sections: Section[]; act
   return (
     <header className="side">
       <div>
-        <p className="prompt">~/quandiq $ whoami</p>
         <h1 className="name">{profile.name}</h1>
         <h2 className="role">
           <span className="typed">{typed}</span>

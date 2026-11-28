@@ -1,3 +1,4 @@
+import Icon from '../Icon';
 import { experience } from '../data';
 import Pills from './Pills';
 
@@ -11,7 +12,14 @@ export default function Experience() {
             <p className="period">{job.period}</p>
             <div>
               <h4>
-                {job.title} · <span className="hl">{job.company}</span>
+                {job.title} ·{' '}
+                {job.url ? (
+                  <a className="company" href={job.url} target="_blank" rel="noreferrer">
+                    {job.company} <Icon name="arrow" />
+                  </a>
+                ) : (
+                  <span className="hl">{job.company}</span>
+                )}
               </h4>
               <p className="loc">{job.location}</p>
               <ul className="points">
