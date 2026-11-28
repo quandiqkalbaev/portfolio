@@ -32,7 +32,7 @@ export default function Skills() {
         </div>
       </div>
 
-      <a className="cta" href={`mailto:${profile.email}`}>
+      <a className="cta" href={profile.telegram} target="_blank" rel="noreferrer">
         Say hello <Icon name="arrow" />
       </a>
     </section>
