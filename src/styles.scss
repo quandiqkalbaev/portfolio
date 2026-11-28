@@ -1,9 +1,9 @@
-$bg: #0a0607;
-$text: #b3a5a8;
-$heading: #f5e9ec;
-$accent: #e8738a;
-$accent-soft: rgba(232, 115, 138, 0.13);
-$glow: rgba(128, 0, 32, 0.35);
+$bg: #010a12;
+$text: #9fb3c4;
+$heading: #f1f7fb;
+$accent: #1aacea;
+$accent-soft: rgba(26, 172, 234, 0.13);
+$glow: rgba(26, 172, 234, 0.12);
 $mono: 'Fira Code', ui-monospace, monospace;
 $sans: 'Inter', system-ui, -apple-system, sans-serif;
 $lg: 1024px;
@@ -258,8 +258,8 @@ strong {
     margin: 0 -20px;
 
     &:hover {
-      background: rgba(128, 0, 32, 0.14);
-      box-shadow: inset 0 1px 0 rgba(232, 115, 138, 0.1);
+      background: rgba(26, 172, 234, 0.06);
+      box-shadow: inset 0 1px 0 rgba(241, 247, 251, 0.08);
     }
   }
 
