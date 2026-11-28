@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Quandiq Kalbaev',
   roles: ['AI Developer', 'Front-end Developer'],
-  tagline: 'Developer passionate about front-end and AI development, learning something new every day.',
+  tagline: 'Front-end by craft, AI by curiosity. Learning something new every day.',
   location: 'Tashkent, Uzbekistan',
   email: 'quandiqkalbaev@gmail.com',
   telegram: 'https://t.me/quandiq',

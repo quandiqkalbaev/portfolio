@@ -1,8 +1,9 @@
-$bg: #07090b;
-$text: #94a3b8;
-$heading: #e2e8f0;
-$accent: #2cf05a;
-$accent-soft: rgba(44, 240, 90, 0.1);
+$bg: #0a0607;
+$text: #b3a5a8;
+$heading: #f5e9ec;
+$accent: #e8738a;
+$accent-soft: rgba(232, 115, 138, 0.13);
+$glow: rgba(128, 0, 32, 0.35);
 $mono: 'Fira Code', ui-monospace, monospace;
 $sans: 'Inter', system-ui, -apple-system, sans-serif;
 $lg: 1024px;
@@ -65,7 +66,7 @@ strong {
   position: fixed;
   inset: 0;
   z-index: 0;
-  background: radial-gradient(600px at var(--x, 50%) var(--y, 30%), rgba(44, 240, 90, 0.07), transparent 80%);
+  background: radial-gradient(600px at var(--x, 50%) var(--y, 30%), $glow, transparent 80%);
 }
 
 .layout {
@@ -257,8 +258,8 @@ strong {
     margin: 0 -20px;
 
     &:hover {
-      background: rgba(30, 41, 59, 0.35);
-      box-shadow: inset 0 1px 0 rgba(148, 163, 184, 0.1);
+      background: rgba(128, 0, 32, 0.14);
+      box-shadow: inset 0 1px 0 rgba(232, 115, 138, 0.1);
     }
   }
 
@@ -360,12 +361,6 @@ strong {
   &:focus-visible {
     background: $accent-soft;
   }
-}
-
-.footer {
-  max-width: 420px;
-  font-size: 13px;
-  color: rgba($text, 0.6);
 }
 
 @media (prefers-reduced-motion: reduce) {

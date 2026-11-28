@@ -25,9 +25,6 @@ export default function App() {
           <About />
           <Experience />
           <Skills />
-          <footer className="footer">
-            <p>Built with React, TypeScript and SCSS. Layout inspired by Brittany Chiang.</p>
-          </footer>
         </main>
       </div>
     </>
